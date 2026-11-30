@@ -1,0 +1,16 @@
+[project]
+name = "batch-etl-pipeline"
+version = "1.0.0"
+description = "Daily batch ETL with Airflow 3: simulated e-commerce orders into a PostgreSQL warehouse."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
